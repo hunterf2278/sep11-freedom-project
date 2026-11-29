@@ -29,13 +29,27 @@ onKeyPress("space", () => {
 
 add([
     rect(width(), 40),
-    pos(0, height()-50),
-    outline(7),
+    pos(0, height() - 50),
+    outline(4),
     area(),
     body({ isStatic: true }),
     color(127, 200, 255),
-
 ])
+
+
+
+add([
+    rect(50,65),
+    area(),
+    pos(width(), height() - 50),
+    outline(5),
+    anchor("botleft"),
+    body({ isStatic: true }),
+    color(127, 200, 255),
+    move(LEFT,240)
+])
+
+
 
 </script>
             
