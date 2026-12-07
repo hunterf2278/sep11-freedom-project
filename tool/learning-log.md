@@ -39,9 +39,11 @@
 * I made the rectangle, but added another feature knwon as ` move(LEFT,240)` which moves my rectange to the left. 
 * Then the `anchor()` feature allows for me define the origun point for positioning
 * Next I added `onKeyPress("space", () =>` which will mael my avatr jump everytime I touch the space bar, however it didn't work. 
-* Howevr, for some reason, it didn't work and i ddin;t know why. I have a feelign its becuase I don;t have a `sprite`, im using a circle as a replacement
+* I don't know  why. I have a feeling its becuase I dont have a `sprite`, im using a circle as a replacement
 * But I am not sure how to add a  `sprite` so I will look at more tutorials to figure it out. 
 
+### 12/7/26
+* 
 
 <!-- 
 * Links you used today (websites, videos, etc)
