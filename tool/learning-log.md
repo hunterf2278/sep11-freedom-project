@@ -36,14 +36,18 @@
  ### 11/28/26
  * Now my next step was to add another moving obstacle into my game and make my avatar jump.
  * so I added another rectangle into my code with the same features i used for my last rectangle.
-* I made the rectangle, but added another feature knwon as ` move(LEFT,240)` which moves my rectange to the left. 
-* Then the `anchor()` feature allows for me define the origun point for positioning
-* Next I added `onKeyPress("space", () =>` which will mael my avatr jump everytime I touch the space bar, however it didn't work. 
+* I made the rectangle, but added another feature knwon as ` move(LEFT,240)` which moves my rectange to the left and it worked.
+* Then the `anchor()` feature allows for me define the origin point for positioning
+* Next I added `onKeyPress("space", () =>` which will make my avatar jump everytime I touch the space bar, however it didn't work. 
 * I don't know  why. I have a feeling its becuase I dont have a `sprite`, im using a circle as a replacement
 * But I am not sure how to add a  `sprite` so I will look at more tutorials to figure it out. 
 
-### 12/7/26
-* 
+### 12/13/26
+* my next step was to add a sprite into my game so that the commands I added in my code before would work
+* I tried looking up videos and tutorials before but they were alll confusing, however, they did give me a hint that I can download an image from google and use that as my sprite. 
+* So I searched a picture of one of my favorite charcetrs, naruto, I found an image of him and downloaded it into my IDE. 
+* However, when I changed my code so it said ` loadSprite("naruto", "./sprites/naruto.png");` and `sprite("naruto"),`with a `pos(100,100)` but it still didn't work.
+ 
 
 <!-- 
 * Links you used today (websites, videos, etc)
