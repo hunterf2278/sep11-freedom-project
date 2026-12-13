@@ -47,6 +47,7 @@
 * I tried looking up videos and tutorials before but they were alll confusing, however, they did give me a hint that I can download an image from google and use that as my sprite. 
 * So I searched a picture of one of my favorite charcetrs, naruto, I found an image of him and downloaded it into my IDE. 
 * However, when I changed my code so it said ` loadSprite("naruto", "./sprites/naruto.png");` and `sprite("naruto"),`with a `pos(100,100)` but it still didn't work.
+* When I did control + shift + "j" it said the error was "it failed to load an image from ""./sprites/naruto.png" and I didn't understand what it mean't.
  
 
 <!-- 
