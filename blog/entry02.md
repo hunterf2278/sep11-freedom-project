@@ -1,7 +1,23 @@
-# Entry 2
-##### X/X/XX
+# Fantasy Game
+##### 12/18/26
 
-Text
+## Content: 
+
+
+## EDP:
+
+
+## Skills:
+
+### Decomposition
+
+###  Time managment
+
+## Summary 
+
+
+
+
 
 [Previous](entry01.md) | [Next](entry03.md)
 
