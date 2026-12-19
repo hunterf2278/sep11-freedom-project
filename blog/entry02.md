@@ -25,7 +25,24 @@ add([
 ])
 ```
 
-Now when I open up my game, my rectangle automatically slides to the left, and I am very proud about that. My next step was to finally add my own sprite to actually jump over the moving rectangle. So, I knew that I had to download and image from the internet to use, then add it into my IDE and use the image in my code so it appears. 
+Now when I open up my game, my rectangle automatically slides to the left, and I am very proud about that. My next step was to finally add my own sprite to actually jump over the moving rectangle. So, I knew that I had to download an image from the internet to use, make it a "png"  then add it into my IDE and use the image in my code so it appears. The image I chose was...
+
+<img width="735" height="807" alt="image" src="https://github.com/user-attachments/assets/778e56d8-95ce-4279-ade5-758b26020711" />
+
+I chose this image because it was naruto, who is one of my favorite anime characters. Then I downloaded it into my IDE using this code
+`loadSprite("naruto", "./sprites/naruto.png");` . I also had to   change my previous code with the circle, so it was...
+
+```
+add([
+    sprite("naruto"),
+    pos(100, 100),
+    scale(5),
+    rotate(40),
+    color(0,0,225),
+   ])
+```
+
+
 
 ## EDP:
 
