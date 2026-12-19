@@ -36,7 +36,7 @@ Throughout the course of this month, one skill I have learned is **Decomposition
 ### Decomposition
 
 ###  Time managment
-During these past couple of weeks, I was very busy with other work from other classes, including other homowork from SEP. I was very overwhelmed and would put off my learning logs till the last minute.  
+During these past couple of weeks, I was very busy with other work from other classes, including other homework from SEP. I was very overwhelmed and would put off my learning logs till the last minute. The learning logs also never took that long, so I almost always put them off. However, i noticed the problem with creating my Sprite was taking longer then a day, and I didn't even have time to figure out the problem.  This made me even more stressed, and I decided that I won't ever do that again. I don't want to rush to figure out the problem or not have the time to fully figure it out at all. I want to be more prepared and not stressed. 
 
 ## Summary 
 
