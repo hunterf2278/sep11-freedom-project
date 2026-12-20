@@ -27,7 +27,7 @@ add([
 
 Now when I open up my game, my rectangle automatically slides to the left, and I am very proud about that. My next step was to finally add my own sprite to actually jump over the moving rectangle. So, I knew that I had to download an image from the internet to use, make it a "png"  then add it into my IDE and use the image in my code so it appears. The image I chose was...
 
-<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/778e56d8-95ce-4279-ade5-758b26020711" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/778e56d8-95ce-4279-ade5-758b26020711" />
 
 I chose this image because it was naruto, who is one of my favorite anime characters. Then I downloaded it into my IDE using this code
 `loadSprite("naruto", "./sprites/naruto.png");` . I also had to   change my previous code with the circle, so it was...
@@ -45,7 +45,7 @@ add([
 I finally was about to load my sprite into my file. So overall, I learned how to make objects move using kaboom, and upload files into my IDE to use.
 
 ## EDP:
-I am now in the third stage of the engineering design process. This stage is all about officially tinkering with your tool, seeing what it is capable of and discovering the different components or elements included in it. 
+I am now in the third stage of the engineering design process. This stage is all about officially tinkering with your tool, seeing what it is capable of and discovering the different components or elements included in it. For example, I learned how to add shapes, such as a rectangle, and make them move. Now, I will continue to be in this stage for the next couple of months so that I know everything Kaboom can do and will be able to use it to create my game. 
 
 ## Skills:
 Throughout the course of this month, one skill I have learned is **Decomposition**, which is  breaking down big problems into smaller problems. That will slowly get me closer to finding a solution. The next skill I need to focus on mastering is **Time Mangament** when learning my tool. 
