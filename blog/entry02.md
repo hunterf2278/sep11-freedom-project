@@ -69,7 +69,7 @@ I developed this skill when actually thinking about my next steps when tinkering
 During these past couple of weeks, I was very busy with other work from other classes, including other homework from SEP. I was very overwhelmed and would put off my learning logs till the last minute. The learning logs also never took that long, so I almost always put them off. However, i noticed a problem  that I would sometimes forget the learning logs and have to rush to get it done late in the afternoon. This made me even more stressed, and I decided that I won't ever do that again. I don't want to  get stressed and rush, then risk only putting half effort into my learning logs. 
 
 ## Summary 
-In summary, I am excited to  get started on building more obstacles and overall expanding my fantasy world through the different components of kaboom. 
+In summary, I am excited to  get started on building more obstacles and overall expanding my fantasy world through the different components of kaboom.
 
 
 
