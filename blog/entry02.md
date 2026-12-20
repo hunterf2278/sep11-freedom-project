@@ -45,7 +45,7 @@ add([
 I finally was about to load my sprite into my file. So overall, I learned how to make objects move using kaboom, and upload files into my IDE to use.
 
 ## EDP:
-I am now in the third stage of the engineering design process. This stage is all about officially tinkering with your tool, seeing what it is capable of and discovering the different components or elements included in it. For example, I learned how to add shapes, such as a rectangle, and make them move. Now, I will continue to be in this stage for the next couple of months so that I know everything Kaboom can do and will be able to use it to create my game. 
+I am now in the third stage of the engineering design process. This stage is all about officially tinkering with your tool, seeing what it is capable of and discovering the different components or elements included in it. For example, I learned how to add shapes, such as a rectangle, and make them move. Now, I will continue to be in this stage for the next couple of months so that I know everything [kaboom.js](https://kaboomjs.com/#add) can do and will be able to use it to create my game. 
 
 ## Skills:
 Throughout the course of this month, one skill I have learned is **Decomposition**, which is  breaking down big problems into smaller problems. That will slowly get me closer to finding a solution. The next skill I need to focus on mastering is **Time Mangament** when learning my tool. 
