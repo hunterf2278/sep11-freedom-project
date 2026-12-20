@@ -42,6 +42,7 @@ add([
    ])
 ```
 
+I finally was about to load myh sprite into my file, however it didnt show up in my game and I need to figure that out. 
 
 
 ## EDP:
