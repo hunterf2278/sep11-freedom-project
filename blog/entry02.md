@@ -51,7 +51,8 @@ I finally was about to load myh sprite into my file, however it didnt show up in
 ## Skills:
 Throughout the course of this month, one skill I have learned is **Decomposition**, which is  breaking down big problems into smaller problems. That will slowly get me closer to finding a solution. The next skill I need to focus on mastering is **Time Mangament** when learning my tool. 
 
-### Decomposition
+### Logical Reasong
+I developed this skill when actually thinking about my next steps when tinkering with my tool. For instance, I thought about my audience and how I wanted them to feel when they played my game. I wanted them to be excited, and eager to continue playing so I had to make my game engaging. That is why I chose to add obstacles that the user's had to overcome, then they could mk=ake choices about what path they wanted to go or what bosses they wanted to face. My first obstacle was a basic one, a moving rectangle that the user would have to jump over once in a while, or jump over multiple times in a row. 
 
 ###  Time managment
 During these past couple of weeks, I was very busy with other work from other classes, including other homework from SEP. I was very overwhelmed and would put off my learning logs till the last minute. The learning logs also never took that long, so I almost always put them off. However, i noticed the problem with creating my Sprite was taking longer then a day, and I didn't even have time to figure out the problem.  This made me even more stressed, and I decided that I won't ever do that again. I don't want to rush to figure out the problem or not have the time to fully figure it out at all. I want to be more prepared and not stressed. 
